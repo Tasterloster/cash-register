@@ -49,7 +49,7 @@ public class Transaction {
     public double getPurchaseCosts(){
         double purchaseCost = 0;
         for (Item item : items){
-            purchaseCost += item.getPurchasePrice()*item.getQuantity();
+            purchaseCost += item.getPurchasePrice()*(double) item.getQuantity();
         }
         return purchaseCost;
     }
